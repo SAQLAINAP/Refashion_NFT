@@ -1,0 +1,34 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Aptos CLI / Move
+.aptos/
+**/build/
+Move.lock
+
+# Node / React
+node_modules/
+**/node_modules/
+dist/
+coverage/
+.parcel-cache/
+.cache/
+
+# React build outputs
+refashion-dapp/frontend/build/
+
+# Generated artifacts
+*.local
+*.cache
+*.tmp
+*.swp
+*.swo

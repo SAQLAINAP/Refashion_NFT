@@ -1,0 +1,30 @@
+[package]
+name = "refashion"
+version = "1.0.0"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[addresses]
+default_addr = "0xaca0f51e5f56c216346985fa5bc0d0363eb1c18bfb0a1bb5573dfaed57f9146d"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "main"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dependencies.AptosStdlib]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "main"
+subdir = "aptos-move/framework/aptos-stdlib"
+
+[dependencies.AptosTokenObjects]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "main"
+subdir = "aptos-move/framework/aptos-token-objects"
+
+[dependencies.MoveStdlib]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "main"
+subdir = "aptos-move/framework/move-stdlib"
